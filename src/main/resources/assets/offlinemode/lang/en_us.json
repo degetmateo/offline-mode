@@ -1,0 +1,13 @@
+{
+  "itemGroup.offlinemode": "Example Mod Tab",
+  "block.offlinemode.example_block": "Example Block",
+  "item.offlinemode.example_item": "Example Item",
+
+  "offlinemode.configuration.title": "Offline Mode Configs",
+  "offlinemode.configuration.section.offlinemode.common.toml": "Offline Mode Configs",
+  "offlinemode.configuration.section.offlinemode.common.toml.title": "Offline Mode Configs",
+  "offlinemode.configuration.items": "Item List",
+  "offlinemode.configuration.logDirtBlock": "Log Dirt Block",
+  "offlinemode.configuration.magicNumberIntroduction": "Magic Number Text",
+  "offlinemode.configuration.magicNumber": "Magic Number"
+}
